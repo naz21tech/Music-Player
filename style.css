@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #b6d9ff, #dbeeff);
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #143d8d;
+}
+
+.controls button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#dropArea {
+    margin-top: 10px;
+    padding: 20px;
+    border: 2px dashed #888;
+    border-radius: 10px;
+}
+
+#dropArea.dragover {
+    background: #eef6ff;
+}
+
+.status {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: green;
+}
+
+.status.offline {
+    color: red;
+}
+
+.video {
+    margin-top: 25px;
+}
+
+.video h2 {
+    color: #143d8d;
+}
+#dropArea {
+    display: block;
+    min-height: 80px;
+    margin-top: 15px;
+    background: #f8f8f8;
+    color: #333;
+    font-weight: bold;
+}
+

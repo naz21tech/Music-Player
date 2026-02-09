@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Music Player</h1>
+
+    <p id="statusMessage" class="status"></p>
+
+    <!-- Audio File Selection -->
+    <input type="file" id="audioFileInput" accept="audio/*">
+    <p id="fileName">No song selected</p>
+
+    <div class="controls">
+        <button id="playBtn">Play</button>
+        <button id="pauseBtn">Pause</button>
+    </div>
+
+    <audio id="audioPlayer" controls></audio>
+
+    <!-- Geolocation -->
+    <div class="location">
+        <button id="getLocationBtn">Get My Location</button>
+        <p id="locationDisplay"></p>
+    </div>
+
+    <!-- Video -->
+    <!-- PART C: VIDEO & MEDIA SUPPORT -->
+<div class="video">
+    <h2>Sample Video</h2>
+    <video id="sampleVideo" controls width="400">
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+</div>
+
+
+    <!-- Drag and Drop -->
+    <div class="drag-drop">
+        <h2>Drag & Drop Audio</h2>
+        <div id="dropArea">Drop audio file here</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
